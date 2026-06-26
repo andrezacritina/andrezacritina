@@ -23,20 +23,6 @@ Desenvolvo projetos independentes que simulam cenários de análise de dados apl
 
 ---
 
-## Estrutura dos projetos
-
-- Definição do problema  
-- Objetivo do negócio  
-- KPIs e métricas de sucesso  
-- Metas  
-- Entendimento dos dados  
-- Limpeza e preparação  
-- Análise exploratória  
-- Modelagem (quando aplicável)  
-- Conclusões e insights  
-
----
-
 ## Objetivo
 
 Desenvolver soluções de dados que apoiem a tomada de decisão em contextos de produto e negócio.
